@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Webpage Design</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/ionicons@5.0.2/dist/css/ionicons.min.css" integrity="sha384-GLhlTQ8iowUJHsZQkYYxC+UVX6AnZRisl9riBO1aFVFL6qqDh1t9+1iS1aR8Mz9H" crossorigin="anonymous">
+ <style>
+        /* Resetting margin and padding for all elements */
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Styling the main container with a background image */
+        .main {
+            width: 100%;
+            background: linear-gradient(to top, rgba(0, 0, 0, 0.5) 50%, rgba(0, 0, 0, 0.329) 50%), url('https://i.postimg.cc/gdS1PGkm/1.jpg');
+            background-position: center;
+            background-size: cover;
+            height: 100vh;
+        }
+
+        /* Styling for the navigation bar */
+        .navbar {
+            width: 1200px;
+            height: 75px;
+            margin: auto;
+        }
+
+        /* Styling for the logo and icon */
+        .icon {
+            width: 200px;
+            float: left;
+            height: 70px;
+            color: #fff;
+        }
+
+        .logo {
+            color: #ff7200;
+            font-size: 35px;
+            font-family: Arial;
+            padding-left: 20px;
+            float: left;
+            padding-top: 10px;
+            margin-top: 5px
+        }
+
+        /* Styling for the menu items */
+        .menu {
+            width: 400px;
+            float: left;
+            height: 70px;
+        }
+
+        ul {
+            float: left;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        ul li {
+            list-style: none;
+            margin-left: 62px;
+            margin-top: 27px;
+            font-size: 14px;
+        }
+
+        ul li a {
+            text-decoration: none;
+            color: #fff;
+            font-family: Arial;
+            font-weight: bold;
+            transition: 0.4s ease-in-out;
+        }
+
+        ul li a:hover {
+            color: #ff7200;
+        }
+
+        /* Styling for the search bar */
+        .search {
+            width: 330px;
+            float: left;
+            margin-left: 270px;
+            color: #fff;
+            margin-top:30px ;
+        }
+
+        .srch {
+            font-family: 'Times New Roman';
+            width: 200px;
+            height: 40px;
+            background: transparent;
+            border: 1px solid #ff7200;
+            margin-top: 13px;
+            color: #fff;
+            border-right: none;
+            font-size: 16px;
+            float: left;
+            padding: 10px;
+            border-bottom-left-radius: 5px;
+            border-top-left-radius: 5px;
+        }
+        search a{
+            decoration:none;
+        }
+
+        .btn {
+            /* Styling for the search button */
+            width: 100px;
+            height: 40px;
+            background: #ff7200;
+            border: 2px solid #ff7200;
+            margin-top: 13px;
+            color: #fff;
+            font-size: 15px;
+            border-bottom-right-radius: 5px;
+            border-bottom-right-radius: 5px;
+            transition: 0.2s ease;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            color: #000;
+        }
+
+        .btn:focus {
+            outline: none;
+        }
+
+        .srch:focus {
+            outline: none;
+        }
+
+        /* Styling for the main content section */
+        .content {
+            width: 1200px;
+            height: auto;
+            margin: auto;
+            color: #fff;
+            position: relative;
+        }
+
+        .content .par {
+            /* Styling for the paragraph in the content section */
+            padding-left: 20px;
+            padding-bottom: 25px;
+            font-family: Arial;
+            letter-spacing: 1.2px;
+            line-height: 30px;
+        }
+
+        .content h1 {
+            /* Styling for the main heading in the content section */
+            font-family: 'Times New Roman';
+            font-size: 50px;
+            padding-left: 20px;
+            margin-top: 9%;
+            letter-spacing: 2px;
+        }
+
+        .content .cn {
+            /* Styling for the "Join Your Team" button */
+            width: 160px;
+            height: 40px;
+            background: #ff7200;
+            border: none;
+            margin-bottom: 10px;
+            margin-left: 20px;
+            font-size: 18px;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: .4s ease;
+        }
+
+        .content .cn a {
+            text-decoration: none;
+            color: #000;
+            transition: .3s ease;
+        }
+
+        .cn:hover {
+            background-color: #fff;
+        }
+
+        .content span {
+            /* Styling for the span element in the content section */
+            color: #ff7200;
+            font-size: 65px
+        }
+
+        /* Styling for the form */
+        .form {
+            width: 250px;
+            height: 380px;
+            background: linear-gradient(to top, rgba(0, 0, 0, 0.8) 50%, rgba(0, 0, 0, 0.8) 50%);
+            position: absolute;
+            top: -20px;
+            left: 870px;
+            transform: translate(0%, -5%);
+            border-radius: 10px;
+            padding: 25px;
+        }
+
+        .form h2 {
+            /* Styling for the form heading */
+            width: 220px;
+            font-family: sans-serif;
+            text-align: center;
+            color: #ff7200;
+            font-size: 22px;
+            background-color: #fff;
+            border-radius: 10px;
+            margin: 2px;
+            padding: 8px;
+        }
+
+        .form input {
+            /* Styling for form input fields */
+            width: 240px;
+            height: 35px;
+            background: transparent;
+            border-bottom: 1px solid #ff7200;
+            border-top: none;
+            border-right: none;
+            border-left: none;
+            color: #fff;
+            font-size: 15px;
+            letter-spacing: 1px;
+            margin-top: 30px;
+            font-family: sans-serif;
+        }
+
+        .form input:focus {
+            outline: none;
+        }
+
+        ::placeholder {
+            /* Styling for the placeholder text */
+            color: #fff;
+            font-family: Arial;
+        }
+
+        .btnn {
+            /* Styling for the "Predict" button */
+            width: 240px;
+            height: 40px;
+            background: #ff7200;
+            border: none;
+            margin-top: 30px;
+            font-size: 18px;
+            border-radius: 10px;
+            cursor: pointer;
+            color: #fff;
+            transition: 0.4s ease;
+        }
+
+        .btnn:hover {
+            background: #fff;
+            color: #ff7200;
+        }
+
+        .btnn a {
+            text-decoration: none;
+            color: #000;
+            font-weight: bold;
+        }
+
+        .form .link {
+            /* Styling for the link in the form */
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 17px;
+            padding-top: 20px;
+            text-align: center;
+        }
+
+        .form .link a {
+            text-decoration: none;
+            color: #ff7200;
+        }
+
+        .liw {
+            /* Styling for a list item with class "liw" */
+            padding-top: 15px;
+            padding-bottom: 10px;
+            text-align: center;
+        }
+
+        .icons a {
+            text-decoration: none;
+            color: #fff;
+        }
+
+        .icons ion-icon {
+            /* Styling for ion-icons in the icons class */
+            color: #fff;
+            font-size: 30px;
+            padding-left: 14px;
+            padding-top: 5px;
+            transition: 0.3s ease;
+        }
+
+        .icons ion-icon:hover {
+            color: #ff7200;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="main">
+        <!-- Navigation bar -->
+        <div class="navbar">
+            <div class="icon">
+                <h2 class="logo">Credit²</h2>
+            </div>
+
+            <div class="menu">
+                <!-- Menu items -->
+                <ul>
+                    <li><a href="#">HOME</a></li>
+                    <li><a href="#">ABOUT</a></li>
+                    <li><a href="#">SERVICE</a></li>
+                    <li><a href="{{ url_for('download_project') }}" target="_blank">Download Project</a></li>
+                    <li><a href="#">CONTACT</a></li>
+                </ul>
+            </div>
+
+            <div class="search">
+                <!-- Search bar -->
+                <a href="{{url_for('login')}}" style="color: #fff; font-size: 20px;" >Login/Register</a>
+            </div>
+
+        </div> 
+
+        <!-- Main content section -->
+        <div class="content">
+            <h1>Loan Predictor With <br><span>Machine learning</span> <br></h1>
+            <p class="par">
+                In the realm of micro-financial forecasting, our Mini Loan Predictor project takes center stage,<br>
+                employing the nimble K-Nearest Neighbors (KNN) algorithm. Designed for datasets of modest<br>
+                size, this project is a testament to the impactful integration of machine learning in predicting<br>
+                loan outcome.
+            </p>
+
+            <!-- "Join Your Team" button -->
+            <button class="cn"><a href="#">Join Your Team</a></button>
+
+            <!-- Form for loan prediction -->
+            <div class="form">
+                <form action="{{url_for("ml_model")}}" method="POST">
+                    <h2>Predict Here</h2>
+                    <!-- Input fields for loans and credit score -->
+                    <input type="text" name="loansinput" id="loansinput" placeholder="Enter Loans Taken">
+                    <input type="text" name="creditinput" id="creditinput" placeholder="Enter Your CreditScore">
+                    <!-- Predict button -->
+                    <button class="btnn" type="submit">Predict</button><br>
+
+                    <!-- Display result -->
+                    {% if result %}
+                        <!-- Change text color based on the result -->
+                        <p style="color: {% if result == 'Congratulations...You are eligible for a new loan' %} green {% else %} red {% endif %};">{{ result }}</p>
+                    {% endif %}<br><br>
+
+                    <!-- Social media icons -->
+                    <div class="icons">
+                        <a href="#"><ion-icon name="logo-facebook"></ion-icon></a>
+                        <a href="#"><ion-icon name="logo-instagram"></ion-icon></a>
+                        <a href="#"><ion-icon name="logo-twitter"></ion-icon></a>
+                        <a href="#"><ion-icon name="logo-google"></ion-icon></a>
+                        <a href="#"><ion-icon name="logo-skype"></ion-icon></a>
+                    </div>
+
+                    
+                </form>
+            </div>
+        </div>
+    </div>
+    <!-- Include Ionicons library -->
+    <script src="https://unpkg.com/ionicons@5.4.0/dist/ionicons.js">
+    document.getElementById("downloadLink").addEventListener("click", function() {
+        // Call a function to trigger the download
+        downloadProject();
+    });
+
+    function downloadProject() {
+        // You can change 'path/to/your/project.pdf' to the actual path of your PDF file
+        var pdfPath = "C:\Users\pavan\Desktop\LOAN\cs mini project.pdf";
+
+        // Create an anchor element
+        var link = document.createElement('a');
+        
+        // Set the href attribute with the file path
+        link.href = pdfPath;
+        
+        // Set the download attribute with the desired file name
+        link.download = 'Loan_Predictor_Project.pdf';
+
+        // Append the anchor element to the document
+        document.body.appendChild(link);
+
+        // Trigger a click on the anchor element to start the download
+        link.click();
+
+        // Remove the anchor element from the document
+        document.body.removeChild(link);
+    }
+    document.querySelector('.search a').addEventListener("click", function(event) {
+        // Prevent the default behavior of the link
+        event.preventDefault();
+
+        // Redirect to the login.html page
+        window.location.href = "{{ url_for('login') }}";
+    });
+</script>
+</body>
+    </html>
+
